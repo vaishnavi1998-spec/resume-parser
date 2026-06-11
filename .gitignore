@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+venv/
+.idea/
+.vscode/
+
+build/
+dist/
+
+*.exe
+*.pkg
+
+output/

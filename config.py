@@ -1,0 +1,2 @@
+INPUT_FOLDER = r"C:\Users\vtalari\OneDrive - Innominds Software Private Limited\Documents 1\resume_parser\Resume_Hub_sample\Exp_Mixed"
+OUTPUT_FILE = r"C:\Users\vtalari\Documents\resume_parser\data\resumes_master_data.xlsx"
